@@ -26,7 +26,7 @@ export default function SlotMachine() {
 
   useEffect(() => {
     if (rollResult) {
-      console.log('roll result', rollResult);
+      // console.log('roll result', rollResult);
       setDisplaySymbols((prev) => [
         ...prev.map((item) => ({
           symbol: item.symbol,
